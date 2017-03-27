@@ -35,4 +35,5 @@ After this you can call your method for purchase products. For example:
 GOW.buy(sku)
 ```
 
+After unzip SDK files you can find an example of using SDK inside _gow.android.plugin.example\app\src\main\java\com\x3m\gow_test\GOWTestActivity.java_ folder.
 
