@@ -17,6 +17,8 @@ For example:
 <meta-data android:name="GOWGameKey" android:value="abcdefXXXXXXXXXXXXabcdef" /> 
 ```
 
+***
+
 ```<meta-data android:name="GOWGameId" android:value="\ [Firebase sender id]" />``` 
 
 Change _[Firebase sender id]_ text to your Firebase sender ID. You can find this information in [Firebase console](https://console.firebase.google.com/).
@@ -28,6 +30,8 @@ For example:
 <meta-data android:name="GOWGameId" android:value="\ 111XXXXXXXXX1111" />
 ```
 
+***
+
 ```<meta-data android:name="GOWPublicKey" android:value="[Android public key]" />```
 
 Change _[Android public key]_ text to your Android public key. You can find this information in [Google Play Developer Console](https://play.google.com). 
@@ -37,6 +41,19 @@ For example:
 ```C#
 <meta-data android:name="GOWPublicKey" android:value="MIIBIjANXXXXXXX…XXXXiQAB" />
 ```
+
+***
+
+```<category android:name="[]" />``` in \<receiver\> sections 
+
+Change _[]_ text to your Android bundle identifier.
+
+For example:
+
+```C#
+<category android:name="com.tst.tst" />
+```
+> Warning: You should change it in all \<receiver\> sections.
 
 So, now we are ready to make small changes in project code. How to init GOW SDK read [[next|Initialization]] chapter.
 
