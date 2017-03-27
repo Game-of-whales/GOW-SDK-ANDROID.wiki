@@ -19,3 +19,20 @@ Call method:
 GOW.init(Activity, skus);
 ```
 
+| Field | Type | Required | Description |
+| ----- |---- | --- | --- |
+| Activity| Activity | yes | Apps' activity |
+| skus | String | yes | The list of SKUs (products identifiers) |
+
+For example:
+```C#
+GOW.init(getActivity(), skus);
+```
+
+After this you can call your method for purchase products. For example:
+
+```C#
+GOW.buy(sku)
+```
+
+
