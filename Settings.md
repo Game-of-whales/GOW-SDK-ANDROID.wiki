@@ -44,16 +44,16 @@ For example:
 
 ***
 
-```<category android:name="[]" />``` in \<receiver\> sections 
+```<category android:name="[Your App id]" />``` in \<receiver\> sections 
 
-Change _[]_ text to your Android bundle identifier.
+Change _[Your App id]_ text to your Android bundle identifier.
 
 For example:
 
 ```C#
 <category android:name="com.tst.tst" />
 ```
-> Warning: You should change it in all \<receiver\> sections.
+> Warning: You should change it in all \<receiver\> sections where this parameter exists.
 
 So, now we are ready to make small changes in project code. How to init GOW SDK read [[next|Initialization]] chapter.
 
