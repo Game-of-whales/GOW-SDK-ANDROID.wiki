@@ -9,8 +9,9 @@ Subscribe to events:
 | GOWBilling.onItemBoughtSuccess | It gives information about success purchases |
 | GOWBilling.onItemBoughtFailed | It gives information about failed purchases |
 | GOWBilling.itemsReceived | It gives information about uncompleted purchases) |
-| GOWController.notificationsRecieved | |
-| GOWController.currentNotificationsRecieved | |
+| GOWController.notificationsReceived | It gives information about received push notifications |
+| GOWController.currentNotificationsReceived | It gives information about current push notification (user has click on it) 
+launched app |
 | GOWController.specialOfferOutdated |It gives information about outdated special offers | 
 
 Call method:
