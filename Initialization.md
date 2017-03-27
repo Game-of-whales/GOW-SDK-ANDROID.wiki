@@ -22,7 +22,7 @@ GOW.init(Activity, skus);
 | Field | Type | Required | Description |
 | ----- |---- | --- | --- |
 | Activity| Activity | yes | Apps' activity |
-| skus | String | yes | The list of SKUs (products identifiers) |
+| skus | String[] | yes | The list of SKUs (products identifiers) |
 
 For example:
 ```C#
