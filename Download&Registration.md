@@ -2,7 +2,7 @@
 
 Download the latest version of SDK from our server.
 
-[[[img/download.png]]](https://github.com/https://github.com/Game-of-whales/GOW-SDK-ANDROID/blob/master/GOW/gow_android_1_0_0.zip)
+[[[img/download.png]]](https://github.com/Game-of-whales/GOW-SDK-ANDROID/blob/master/GOW/gow_android_1_0_0.zip)
 
 Previous Game of whales SDK versions available in our [repository](https://github.com/Game-of-whales/GOW-SDK-ANDROID).
 
