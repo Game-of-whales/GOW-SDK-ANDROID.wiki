@@ -1,0 +1,39 @@
+Implement SDK to your project. For this unzip the SDK’s files and add all files inside the _Native Android SDK/jar_ folder to your Android Studio project.
+
+Now you should make some changes in your _AndroidManifest.xml_ file:
+* Open _AndroidManifest.xml_ file inside _gow.android.plugin.example\app\src\main_ folder.
+
+* Copy text between  ```<!-- Required section begins -->``` and  ```<!-- Required section ends -->``` lines and paste it to your project’s _AndroidManifest.xml_ file.
+
+* Edit the following parameters in your _AndroidManifest.xml_ file:
+
+```<meta-data android:name="GOWGameKey" android:value="[Your GOW Game key]" />```
+
+Change _[Your GOW Game key]_ text to your game key. You can find your game key on _Game Settings_ page of **Game of Whales**.
+
+For example:
+
+```C#
+<meta-data android:name="GOWGameKey" android:value="abcdefXXXXXXXXXXXXabcdef" /> 
+```
+
+```<meta-data android:name="GOWGameId" android:value="\ [Firebase sender id]" />``` 
+
+Change _[Firebase sender id]_ text to your Firebase sender ID. You can find this information in [Firebase console](https://console.firebase.google.com/).
+
+> Warning: it’s important to save backslash (\) and space before the _Firebase sender ID_ value.
+
+For example:
+```C#
+<meta-data android:name="GOWGameId" android:value="\ 111XXXXXXXXX1111" />
+```
+
+```<meta-data android:name="GOWPublicKey" android:value="[Android public key]" />```
+
+Change _[Android public key]_ text to your Android public key. You can find this information in [Google Play Developer Console](https://play.google.com). 
+
+For example:
+
+```C#
+<meta-data android:name="GOWPublicKey" android:value="MIIBIjANXXXXXXX…XXXXiQAB" />
+```
