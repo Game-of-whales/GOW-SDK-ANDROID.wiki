@@ -37,3 +37,9 @@ For example:
 ```C#
 <meta-data android:name="GOWPublicKey" android:value="MIIBIjANXXXXXXX…XXXXiQAB" />
 ```
+
+So, now we are ready to make small changes in project code. How to init GOW SDK read [[next|Initialization]] chapter.
+
+***
+
+[[NEXT &rarr;|Initialization]]
