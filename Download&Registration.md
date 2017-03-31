@@ -8,7 +8,7 @@ The previous SDK's versions are available in our [repository](https://github.com
 
 ### Registration
 
-* SDK uses [Firebase Cloud Messaging](https://firebase.google.com/docs/cloud-messaging/) to sending push notifications to users. So, you should register your project in the [_Firebase console_](https://console.firebase.google.com). It's necessary for correct work of push notifications.
+* The SDK uses [Firebase Cloud Messaging](https://firebase.google.com/docs/cloud-messaging/) to send push notifications to the users. So, register your project in the [_Firebase console_](https://console.firebase.google.com). It's necessary for correct work of push notifications.
 
 * Add your app to [Google Play Developer Console](https://play.google.com/).
 
