@@ -1,9 +1,9 @@
-Implement SDK to your project. For this unzip the SDK’s files and add all files inside the _Native Android SDK/jar_ folder to your Android Studio project.
+Implement the SDK to your project. For this unzip the SDK’s files and add all files inside the _Native Android SDK/jar_ folder to your Android Studio project.
 
-Now you should make some changes in your _AndroidManifest.xml_ file:
+Now you need to make some changes in your _AndroidManifest.xml_ file:
 * Open _AndroidManifest.xml_ file inside _gow.android.plugin.example\app\src\main_ folder.
 
-* Copy text between  ```<!-- Required section begins -->``` and  ```<!-- Required section ends -->``` lines and paste it to your project’s _AndroidManifest.xml_ file.
+* Copy a text between  ```<!-- Required section begins -->``` and  ```<!-- Required section ends -->``` lines and paste it to your project’s _AndroidManifest.xml_ file.
 
 * Edit the following parameters in your _AndroidManifest.xml_ file:
 
@@ -55,7 +55,7 @@ For example:
 ```
 > Warning: You should change it in all \<receiver\> sections where this parameter exists.
 
-So, now we are ready to make small changes in project code. How to init GOW SDK read [[next|Initialization]] chapter.
+So, now we are ready to make small changes in project code. Read [[next|Initialization]] chapter to learn how to init the SDK.
 
 ***
 
