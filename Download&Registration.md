@@ -19,8 +19,8 @@ The previous SDK's versions are available in our [repository](https://github.com
 
 | Field | Description | How to get |
 | ----- |---- | --- |
-| Game Key | Your game's security key | It's generated automatically when you add you game to **Game of Whales**.|
-| Special Offer Payload Key | Used for the verification of purchases that made through special offers which were registered in **Game of Whales.** | It's generated automatically when you add you game to **Game of Whales**. |
+| Game Key | Your game's security key | It's generated automatically when you add your game to **Game of Whales**.|
+| Special Offer Payload Key | Used for the verification of purchases that made through special offers which were registered in **Game of Whales.** | It's generated automatically when you add your game to **Game of Whales**. |
 | Firebase Sender ID | _Sender ID_ in [Firebase console](https://console.firebase.google.com/) | Create a Firebase project in the [Firebase console](https://console.firebase.google.com/). <br>Add your app to that project (add different apps for _Android_ and _iOS_). <br>Open your app's settings and go to the _CLOUD MESSAGING_ tab. <br>Copy _Sender ID_ and paste it into the appropriate field on the [Game Settings](http://gameofwhales.com/#/documentation/game) page.|
 | Firebase Server Key | _Server Key_ in [Firebase console](https://console.firebase.google.com/) | Create a Firebase project in the [Firebase console](https://console.firebase.google.com/). <br>Add your app to that project (add different apps for _Android_ and _iOS_). <br> Open your app's settings and go to the _CLOUD MESSAGING_ tab. <br>Copy _Server Key_ and paste it into the appropriate field on the [Game Settings](http://gameofwhales.com/#/documentation/game) page.|
 | Android Public License Key | _License Key_ in [Google Play Developer Console](https://play.google.com) | Add your game to the [Google Play Developer Console](https://play.google.com). <br> Copy YOUR LICENCE KEY FOR THIS APPLICATION and paste it into the appropriate field on the [Game Settings](http://gameofwhales.com/#/documentation/game) page. |
