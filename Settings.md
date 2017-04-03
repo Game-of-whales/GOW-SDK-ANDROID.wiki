@@ -1,4 +1,4 @@
-Implement the SDK to your project. For this unzip the SDK’s files and add all files inside the _Native Android SDK/jar_ folder to your Android Studio project.
+Implement the SDK to your project. To do so, unzip the SDK’s files and add all files inside the _Native Android SDK/jar_ folder to your Android Studio project.
 
 Now you need to make some changes in your _AndroidManifest.xml_ file:
 * Open _AndroidManifest.xml_ file inside _gow.android.plugin.example\app\src\main_ folder.
@@ -55,7 +55,7 @@ For example:
 ```
 > Warning: You should change it in all \<receiver\> sections where this parameter exists.
 
-So, now we are ready to make small changes in project code. Read [[next|Initialization]] chapter to learn how to init the SDK.
+Now we are ready to make small changes in the project code. Read the [[next|Initialization]] chapter to learn how to init the SDK.
 
 ***
 
