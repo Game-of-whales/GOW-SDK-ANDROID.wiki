@@ -13,7 +13,7 @@ The previous SDK's versions are available in our [repository](https://github.com
 * Add your app to [Google Play Developer Console](https://play.google.com/).
 
 
-* Add your app to **Game of Whales**. For this visit our [website](http://gameofwhales.com/#/), create [an account](http://gameofwhales.com/#/documentation/account), [register](http://gameofwhales.com/#/documentation/game) your app and set its parameters.
+* Add your app to **Game of Whales**. To do so visit our [website](http://gameofwhales.com/#/), create [an account](http://gameofwhales.com/#/documentation/account), [register](http://gameofwhales.com/#/documentation/game) your app and set its parameters.
 
 [[img/newGame.png]]
 
