@@ -97,7 +97,7 @@ protected void onActivityResult(int requestCode, int resultCode, Intent data)
 
 ### Step 7 (only if you use push notifications)
 
-In order to send the information to **Game of Whales** regarding a player's reaction on a push notification (to increase push campaign's _Reacted_ field) of an already started app call the following method: 
+In order to send the information to **Game of Whales** regarding a player's reaction on a push notification (to increase push campaign's [_Reacted_](http://www.gameofwhales.com/#/documentation/push_analyze) field) of an already started app call the following method: 
 ```diff
 +	GameOfWhales.PushReacted(pushID);
 ```
@@ -109,3 +109,10 @@ public void onMessageReceived(RemoteMessage remoteMessage) {
 super.onMessageReceived(remoteMessage);
 +	final String pushId = remoteMessage.getData().get(GameOfWhales.PUSH_ID);
 ```
+
+
+
+> You can find an example of using the SDK inside ...
+
+
+Run your game. The information about it began to be collected and displayed on the [[dashboard|http://gameofwhales.com/#/documentation/dashboard]]. In a few days, you will get data for analyzing.
