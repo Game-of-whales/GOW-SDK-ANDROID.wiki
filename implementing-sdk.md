@@ -3,69 +3,73 @@ Implement the SDK to your project. To do so, unzip the SDK’s files and add all
 
 ### Step 2
 Add the following dependencies to _build.gradle_:
-<pre><code>
+```java
 dependencies {
 	...
-        <b>compile project('com.gameofwhales.sdk:1.0.0'</b>
-        <b>compile 'com.android.volley:volley:1.0.0'</b>
-</code></pre>
+        compile project('com.gameofwhales.sdk:1.0.0')
+        compile 'com.android.volley:volley:1.0.0'
+```
 
 ### Step 3
 Add the following row to your _AndroidManifest.xml_ and change _GAME_ID_ to your game key. You can find your game key on [Game Settings](http://gameofwhales.com/#/documentation/game) page of **Game of Whales**.
 
-```diff
-+<meta-data android:name="gameOfWhales.gameId" android:value="GAME_ID" />
+```java
+...
+<meta-data android:name="gameOfWhales.gameId" android:value="GAME_ID" />
 </application>
 ```
 
 ### Step 4
-Init _Game of Whales SDK_ in your _Activity Start_ class:
+Init _Game of Whales SDK_ in your _Activity Start_ class.
 
-```diff
-+import com.gameofwhales.sdk.GameOfWhales;
-+import com.gameofwhales.sdk.GameOfWhalesListener;
-+import com.gameofwhales.sdk.Replacement;
+```java
+// GoW_import
+import com.gameofwhales.sdk.GameOfWhales;
+import com.gameofwhales.sdk.GameOfWhalesListener;
+import com.gameofwhales.sdk.Replacement;
+
 ...
 @Override
     protected void onCreate(Bundle savedInstanceState) {
     ...
-+    GameOfWhales.Init(this, gowListener);
+   // GoW_Init
+    GameOfWhales.Init(this, gowListener);
 ```
 
 ### Step 5
 Create new listner and add your functionality to it.
 
 For example:
-```diff
+```java
 
-+private GameOfWhalesListener gowListener = new GameOfWhalesListener() {
-+
-+        @Override
-+        public void onSpecialOfferAppeared(Replacement replacement) {
-+        	//TODO: replace original product to replacement.offerProduct.getSku()
-+        }
-+
-+        @Override
-+        public void onSpecialOfferDisappeared(Replacement replacement) {
-+            //TODO: return original product replacement.originalSku
-+        }
-+
-+        @Override
-+        public void onSpecialOfferPurchased(Replacement replacement) {
-+        }
-+
-+        @Override
-+        public void onNeedRequestDetails(ArrayList<String> skus) {
-+        	//TODO: request details for sku from massive 
-+        }
-+
-+    };
+private GameOfWhalesListener gowListener = new GameOfWhalesListener() {
+
+        @Override
+        public void onSpecialOfferAppeared(Replacement replacement) {
+            //TODO: replace original product to replacement.offerProduct.getSku()
+        }
+
+        @Override
+        public void onSpecialOfferDisappeared(Replacement replacement) {
+            //TODO: return original product replacement.originalSku
+        }
+
+        @Override
+        public void onSpecialOfferPurchased(Replacement replacement) {
+        }
+
+        @Override
+        public void onNeedRequestDetails(ArrayList<String> skus) {
+            //TODO: request details for sku from massive 
+        }
+
+    };
 ```
 
 
 ### Step 6 (only if you use in-app purchases) 
 Add the following line to the method to get in-app details:
-```diff
+```java
 Bundle details = null;
 try {
     details = service.getSkuDetails(3, pck, "inapp", query);
@@ -77,20 +81,22 @@ try {
 int response = details.getInt("RESPONSE_CODE");
 if (response == 0)
 {
-+        	GameOfWhales.DetailsReceived(data);
+     // GoW_call DetailsReceived()
+        GameOfWhales.DetailsReceived(data);
 }
 ```
 
 
 And add the following line to _onActivityResult_ for successful purchase:
-```diff
+```java
 @Override
 protected void onActivityResult(int requestCode, int resultCode, Intent data) 
 {
 	if (requestCode == BILLING_REQUEST_CODE && resultCode == RESULT_OK) 
 	{
 	...
-+       	GameOfWhales.InAppPurchased(data);
+        // GoW_call InAppPurchased()
+        	GameOfWhales.InAppPurchased(data);
 ```
 
 
@@ -98,16 +104,18 @@ protected void onActivityResult(int requestCode, int resultCode, Intent data)
 ### Step 7 (only if you use push notifications)
 
 In order to send the information to **Game of Whales** regarding a player's reaction on a push notification (to increase push campaign's [_Reacted_](http://www.gameofwhales.com/#/documentation/push_analyze) field) of an already started app call the following method: 
-```diff
-+	GameOfWhales.PushReacted(pushID);
+```java
+      GameOfWhales.PushReacted(pushID);
 ```
 
 If you use **Firebase Messaging Service**, you can use the following code to get _PushID_:
-```diff
+```java
 @Override
 public void onMessageReceived(RemoteMessage remoteMessage) {
 super.onMessageReceived(remoteMessage);
-+	final String pushId = remoteMessage.getData().get(GameOfWhales.PUSH_ID);
+
+       // GoW_Get PushID
+	final String pushId = remoteMessage.getData().get(GameOfWhales.PUSH_ID);
 ```
 
 
