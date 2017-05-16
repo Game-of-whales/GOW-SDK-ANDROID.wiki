@@ -3,12 +3,12 @@ Implement the SDK to your project. To do so, unzip the SDK’s files and add all
 
 ### Step 2
 Add the following dependencies to _build.gradle_:
-```
+<pre><code>
 dependencies {
 	...
-+       compile project('com.gameofwhales.sdk:1.0.0'
-+	compile 'com.android.volley:volley:1.0.0'
-```
+        <b>compile project('com.gameofwhales.sdk:1.0.0'</b>
+        <b>compile 'com.android.volley:volley:1.0.0'</b>
+</code></pre>
 
 ### Step 3
 Add the following row to your _AndroidManifest.xml_ and change _GAME_ID_ to your game key. You can find your game key on [Game Settings](http://gameofwhales.com/#/documentation/game) page of **Game of Whales**.
