@@ -1,7 +1,6 @@
-### Step 1
-Implement the SDK to your project. To do so, unzip the SDK’s files and add all files inside the Native Android SDK/jar folder to your Android Studio project.
+Implement the SDK to your project.
 
-### Step 2
+### Step 1
 Add the following dependencies to _build.gradle_:
 ```java
 dependencies {
@@ -10,7 +9,7 @@ dependencies {
         compile 'com.android.volley:volley:1.0.0'
 ```
 
-### Step 3
+### Step 2
 Add the following row to your _AndroidManifest.xml_ and change _GAME_ID_ to your game key. You can find your game key on [Game Settings](http://gameofwhales.com/#/documentation/game) page of **Game of Whales**.
 
 ```java
@@ -19,7 +18,7 @@ Add the following row to your _AndroidManifest.xml_ and change _GAME_ID_ to your
 </application>
 ```
 
-### Step 4
+### Step 3
 Init _Game of Whales SDK_ in your _Activity Start_ class.
 
 ```java
@@ -36,7 +35,7 @@ import com.gameofwhales.sdk.Replacement;
     GameOfWhales.Init(this, gowListener);
 ```
 
-### Step 5
+### Step 4
 Create new listner and add your functionality to it.
 
 For example:
@@ -67,8 +66,8 @@ private GameOfWhalesListener gowListener = new GameOfWhalesListener() {
 ```
 
 
-### Step 6 (only if you use in-app purchases) 
-Add the following line to the method to get in-app details:
+### Step 5 (only if you use in-app purchases) 
+Add the following line to the code when you get in-app details:
 ```java
 Bundle details = null;
 try {
@@ -101,7 +100,7 @@ protected void onActivityResult(int requestCode, int resultCode, Intent data)
 
 
 
-### Step 7 (only if you use push notifications)
+### Step 6 (only if push notifications are shown inside your app by using the game's code)
 
 In order to send the information to **Game of Whales** regarding a player's reaction on a push notification (to increase push campaign's [_Reacted_](http://www.gameofwhales.com/#/documentation/push_analyze) field) of an already started app call the following method: 
 ```java
