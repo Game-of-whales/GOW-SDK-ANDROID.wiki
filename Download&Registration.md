@@ -26,8 +26,8 @@ The previous SDK's versions are available in our [repository](https://github.com
 | Android Public License Key | _License Key_ in [Google Play Developer Console](https://play.google.com) | Add your game to the [Google Play Developer Console](https://play.google.com). <br> Copy YOUR LICENCE KEY FOR THIS APPLICATION and paste it into the appropriate field on the [Game Settings](http://gameofwhales.com/#/documentation/game) page. |
 | Android Bundle Identifier | Bundle identifier for your game| Add your game into the [Google Play Developer Console](https://play.google.com). <br> Copy the information under the game title in the console and paste it into the appropriate field on the [Game Settings](http://gameofwhales.com/#/documentation/game) page. |
 | Android Notification Icon | Icon's title, which will be added to push notifications from **Game of Whales**. |In _Unity Editor_ add (or replace existing file) your game icon to the following folder: **Plugins** >> **Android** >> **res** >> _drawable_. Enter the name of this icon to appropriate field on  [Game Settings](http://gameofwhales.com/#/documentation/game) page. |
-| iOS Bundle Identifier | Bundle Identifier in **iOS Developer Center**|Sign in to the **iOS Developer Center**. Click on the _Certificates, Identifiers, and Profiles_. Choose _Identifiers_ from _iOS Apps_ list. Click on the _App IDs_ tab, select your game and copy _iOS Bundle Identifier_. Paste it into the appropriate field on [Game Settings](http://gameofwhales.com/#/documentation/game) page. |
 
 
-[[NEXT &rarr;|Settings]]
+
+[[NEXT &rarr;|SDK implementing]]
 
