@@ -1,3 +1,5 @@
+>This article is for SDK 1.0.0 only.
+
 On the previous step, we added the SDK to a project and made a connection to [gameofwhales.com](https://app.gameofwhales.com/#/). Now we are ready to init the SDK.
 
 To send the information about purchases to **Game of Whales** and receive push notifications do the following steps:
