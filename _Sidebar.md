@@ -2,7 +2,7 @@
 
 ### Setup
 * [[Download&Registration|Download&Registration]]
-* [[Settings|Settings]]
+* [[SDK implementing|SDK implementing]]
 
 ### Use
 * [[Initialization|Initialization]]
