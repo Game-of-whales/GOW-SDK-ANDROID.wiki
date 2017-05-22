@@ -1,3 +1,5 @@
+>This article is for SDK 1.0.0 only.
+
 Implement the SDK to your project. To do so, unzip the SDK’s files and add all files inside the _Native Android SDK/jar_ folder to your Android Studio project.
 
 Now you need to make some changes in your _AndroidManifest.xml_ file:
