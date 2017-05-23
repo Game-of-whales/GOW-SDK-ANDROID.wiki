@@ -5,8 +5,7 @@ Add the following dependencies to _build.gradle_:
 ```java
 dependencies {
 	...
-        compile project('com.gameofwhales.sdk:1.0.0')
-        compile 'com.android.volley:volley:1.0.0'
+        compile project('com.gameofwhales.sdk:1.0.1')
 ```
 
 ### Step 2
@@ -31,7 +30,7 @@ import com.gameofwhales.sdk.Replacement;
 @Override
     protected void onCreate(Bundle savedInstanceState) {
     ...
-   // GoW_Init
+    // GoW_Init
     GameOfWhales.Init(this, gowListener);
 ```
 
@@ -67,7 +66,7 @@ private GameOfWhalesListener gowListener = new GameOfWhalesListener() {
 
 
 ### Step 5 (only if you use in-app purchases) 
-Add the following line to the code when you get in-app details:
+Add ```GameOfWhales.DetailsReceived``` line to the code when you get in-app details:
 ```java
 Bundle details = null;
 try {
@@ -81,12 +80,12 @@ int response = details.getInt("RESPONSE_CODE");
 if (response == 0)
 {
      // GoW_call DetailsReceived()
-        GameOfWhales.DetailsReceived(data);
+     GameOfWhales.DetailsReceived(data);
 }
 ```
 
 
-And add the following line to _onActivityResult_ for successful purchase:
+And add ```GameOfWhales.InAppPurchased``` line to _onActivityResult_ for successful purchase:
 ```java
 @Override
 protected void onActivityResult(int requestCode, int resultCode, Intent data) 
@@ -95,7 +94,7 @@ protected void onActivityResult(int requestCode, int resultCode, Intent data)
 	{
 	...
         // GoW_call InAppPurchased()
-        	GameOfWhales.InAppPurchased(data);
+        GameOfWhales.InAppPurchased(data);
 ```
 
 
@@ -111,10 +110,10 @@ If you use **Firebase Messaging Service**, you can use the following code to get
 ```java
 @Override
 public void onMessageReceived(RemoteMessage remoteMessage) {
-super.onMessageReceived(remoteMessage);
+       super.onMessageReceived(remoteMessage);
 
        // GoW_Get PushID
-	final String pushId = remoteMessage.getData().get(GameOfWhales.PUSH_ID);
+       final String pushId = remoteMessage.getData().get(GameOfWhales.PUSH_ID);
 ```
 
 
