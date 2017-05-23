@@ -3,5 +3,4 @@
 This wiki includes the documentation for _Game of Whales Android Native SDK_. You can find information about the another SDK in [[documentation about Game of Whales|http://gameofwhales.com/#/documentation/setup]].
 
 * [[Download & Registration|Download&Registration]]
-* [[For SDK 1.0.1|SDK implementing]]
-* [[For SDK 1.0.0|Settings]]
+* [[SDK implementing]]
