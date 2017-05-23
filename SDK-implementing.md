@@ -1,3 +1,6 @@
+[ ![Download](https://api.bintray.com/packages/gameofwhales/maven/sdk/images/download.svg) ](https://bintray.com/gameofwhales/maven/sdk/_latestVersion)
+
+
 Implement the SDK to your project.
 
 ### Step 1
