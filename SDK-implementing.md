@@ -1,4 +1,3 @@
->This article is for SDK 1.0.1 only.
 Implement the SDK to your project.
 
 ### Step 1
