@@ -1,17 +1,6 @@
-### Download
-
-Download the latest version of SDK from our server.
-
-[[[img/download.png]]](https://github.com/Game-of-whales/GOW-SDK-ANDROID/blob/master/GOW/gow_android_1_0_0.zip)
-
-The previous SDK's versions are available in our [repository](https://github.com/Game-of-whales/GOW-SDK-ANDROID).
+[ ![Download](https://api.bintray.com/packages/gameofwhales/maven/sdk/images/download.svg) ](https://bintray.com/gameofwhales/maven/sdk/_latestVersion)
 
 ### Registration
-
-* The SDK uses [Firebase Cloud Messaging](https://firebase.google.com/docs/cloud-messaging/) to send push notifications to the users. So, register your project in the [_Firebase console_](https://console.firebase.google.com). It's necessary for correct work of push notifications.
-
-* Add your app to [Google Play Developer Console](https://play.google.com/).
-
 
 * Add your app to **Game of Whales**. To do so visit our [website](http://gameofwhales.com/#/), create [an account](http://gameofwhales.com/#/documentation/account), [register](http://gameofwhales.com/#/documentation/game) your app and set its parameters.
 
